@@ -41,7 +41,7 @@ This will generate the following response (formatted):
 
 ### Advanced usage
 #### What's actually required
-- The font name letter case is strict (use what's in the catalogue)
+- The font name letter case is strict (use what's in the [catalogue](https://github.com/alfredxing/brick/wiki/Notes#font-catalogue))
 - Either a literal space (%20 URL encoded) or a `+` to represent spaces in the font name
 - Numeral font weights
 - That the font you're trying to retrieve actually exists in the catalogue
