@@ -59,6 +59,11 @@ We have a set of flags that you can add after the weights for each font to custo
 - `w`: Disable WOFF serving
 - `f`: Don't try to use local installed fonts (force from server)
 
+For example, if you wanted to enable SVG's and force from server for TeX Gyre Heros, and disable OTF's for Libre Baskerville, you would use
+```html
+<link rel="stylesheet" href="//get.brick.im/TeX+Gyre+Heros:400,700:sf/Libre+Baskerville:400:o">
+```
+
 #### CDN
 Brick uses a small CDN when downloading fonts (the CSS generation is not served from a CDN), selecting the closest server based on the user's IP (using [MaxMind's GeoIP database](http://www.maxmind.com)).
 ##### Server List
