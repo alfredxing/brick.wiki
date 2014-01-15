@@ -66,4 +66,4 @@ Brick uses a small CDN when downloading fonts (the CSS generation is not served 
 - `lax.cdn.brick.im`: Los Angeles, CA, United States
 
 ##### Server sponsoring
-Want to help out by sponsoring a server? Please contact us [by email](http://get.brick.im/email).
+Want to help out by sponsoring a server? Please contact me [by email](http://get.brick.im/email).
