@@ -39,12 +39,7 @@ This will generate the following response (formatted):
 }
 ```
 
-### Font catalogue
-The font catalogue and preview can be found at [the website](http://brick.im). It's currently preview-only, but a URL builder will probably be coming soon.
-
-I can't guarantee that all available fonts will be on the site, so for an exhaustive list, see the [catalogue file](https://github.com/alfredxing/brick/blob/master/cat.json).
-
-### Advanced usage & notes
+### Advanced usage
 #### What's actually required
 - The font name letter case is strict (use what's in the catalogue)
 - Either a literal space (%20 URL encoded) or a `+` to represent spaces in the font name
@@ -63,12 +58,3 @@ For example, if you wanted to enable SVG's and force from server for TeX Gyre He
 ```html
 <link rel="stylesheet" href="//get.brick.im/TeX+Gyre+Heros:400,700:sf/Libre+Baskerville:400:o">
 ```
-
-#### CDN
-Brick uses a small CDN when downloading fonts (the CSS generation is not served from a CDN), selecting the closest server based on the user's IP (using [MaxMind's GeoIP database](http://www.maxmind.com)).
-##### Server List
-- `sea.cdn.brick.im`: Seattle, WA, United States; also the CSS server
-- `lax.cdn.brick.im`: Los Angeles, CA, United States
-
-##### Server sponsoring
-Want to help out by sponsoring a server? Please contact me [by email](http://get.brick.im/email).
