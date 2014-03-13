@@ -7,7 +7,6 @@ I can't guarantee that all available fonts will be on the site, so for an exhaus
 Brick uses a small CDN when downloading fonts (the CSS generation is not served from a CDN), selecting the closest server based on the user's IP (using [MaxMind's GeoIP database](http://www.maxmind.com)).
 #### Server List
 - `sea.cdn.brick.im`: Seattle, WA, United States; also the CSS server
-- `lax.cdn.brick.im`: Los Angeles, CA, United States
 
 #### Server sponsoring
 Want to help out by sponsoring a server? Please contact me [by email](http://get.brick.im/email).
