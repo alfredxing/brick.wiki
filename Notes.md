@@ -5,7 +5,7 @@ I can't guarantee that all available fonts will be on the site, so for an exhaus
 
 ### CDN
 > ***Note***:  
-> I'm currently in contact with [Fastly](https://www.fastly.com), a leading CDN provider, and they have agreed to sponsor the project. I'll be posting updates on that soon!
+> I'm currently in contact with [Fastly](https://www.fastly.com), a leading CDN provider, and they have agreed to sponsor the project as we launch. I'll be posting updates on that soon!
 
 Brick uses a small CDN when downloading fonts (the CSS generation is not served from a CDN), selecting the closest server based on the user's IP (using [MaxMind's GeoIP database](http://www.maxmind.com)).
 #### Server List
