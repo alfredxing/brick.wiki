@@ -4,6 +4,8 @@ The font catalogue and preview can be found at [the website](http://brick.im). I
 I can't guarantee that all available fonts will be on the site, so for an exhaustive list, see the [catalogue file](https://github.com/alfredxing/brick/blob/master/cat.json).
 
 ### CDN
+_Note_: I'm currently in contact with [Fastly](https://www.fastly.com), one of the leading CDN providers, and they have agreed to sponsor the project. I'll be posting updates on that soon!
+
 Brick uses a small CDN when downloading fonts (the CSS generation is not served from a CDN), selecting the closest server based on the user's IP (using [MaxMind's GeoIP database](http://www.maxmind.com)).
 #### Server List
 - `sea.cdn.brick.im`: Seattle, WA, United States; also the CSS server
