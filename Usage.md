@@ -16,26 +16,26 @@ This will generate the following response (formatted):
     font-family: 'EB Garamond';
     font-style: normal;
     font-weight: 400;
-    src: local('EB Garamond 12'), url(https://sea.cdn.brick.im/ebgaramond/400.otf) format('opentype'), url(https://sea.cdn.brick.im/ebgaramond/400.woff) format('woff');
+    src: local('EB Garamond 12'),url(//sea.cdn.brick.im/ebgaramond/400.woff) format('woff');
 }
 @font-face {
     font-family: 'EB Garamond';
     font-style: italic;
     font-weight: 400;
-    src: local('EB Garamond 12 Italic'), url(https://sea.cdn.brick.im/ebgaramond/400i.otf) format('opentype'), url(https://sea.cdn.brick.im/ebgaramond/400i.woff) format('woff');
+    src: local('EB Garamond 12 Italic'),url(//sea.cdn.brick.im/ebgaramond/400i.woff) format('woff');
 }
 
 @font-face {
     font-family: 'Open Sans';
     font-style: normal;
     font-weight: 400;
-    src: local('Open Sans'), url(https://sea.cdn.brick.im/opensans/400.otf) format('opentype'), url(https://sea.cdn.brick.im/opensans/400.woff) format('woff');
+    src: local('Open Sans'),url(//sea.cdn.brick.im/opensans/400.woff) format('woff');
 }
 @font-face {
     font-family: 'Open Sans';
     font-style: normal;
     font-weight: 700;
-    src: local('Open Sans Bold'), url(https://sea.cdn.brick.im/opensans/700.otf) format('opentype'), url(https://sea.cdn.brick.im/opensans/700.woff) format('woff');
+    src: local('Open Sans Bold'),url(//sea.cdn.brick.im/opensans/700.woff) format('woff');
 }
 ```
 
