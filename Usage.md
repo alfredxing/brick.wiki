@@ -49,12 +49,9 @@ This will generate the following response (formatted):
 #### Flags
 We have a set of flags that you can add after the weights for each font to customize exactly what response you get.
 
-- `s`: Enable SVG (gzipped) serving (for better rendering in Chrome; this may break some fonts though)
-- `o`: Disable OTF serving
-- `w`: Disable WOFF serving
 - `f`: Don't try to use local installed fonts (force from server)
 
-For example, if you wanted to enable SVG's and force from server for TeX Gyre Heros, and disable OTF's for Libre Baskerville, you would use
+For example, if you wanted to force from server for TeX Gyre Heros while loading Libre Baskerville normally, you would use
 ```html
-<link rel="stylesheet" href="//get.brick.im/TeX+Gyre+Heros:400,700:sf/Libre+Baskerville:400:o">
+<link rel="stylesheet" href="//get.brick.im/TeX+Gyre+Heros:400,700:f/Libre+Baskerville:400">
 ```
