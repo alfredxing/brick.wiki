@@ -1,0 +1,1 @@
+The simplest way to contribute is to suggest a font. Open up an issue for this!
