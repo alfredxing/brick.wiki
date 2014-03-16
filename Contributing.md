@@ -20,7 +20,7 @@ This is a standard JSON object. Under each font we find key-value paris. The key
 Use the other fonts as examples; this should be pretty straightforward.
 7. Make sure you have the latest upstream version, then send a pull request!
 
-#### Using a FontForge script to batch convert fonts
+##### Using a FontForge script to batch convert fonts
 You can use a FontForge script to batch convert for step 3 above:
 
 FontForge script (`script.pe`):
