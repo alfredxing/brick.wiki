@@ -1,4 +1,6 @@
-The simplest way to contribute is to suggest a font. [Open up an issue](https://github.com/alfredxing/brick/issues/new) for this!
+## Simple & easy ways to contribute
+- Suggest a font. [Open up an issue](https://github.com/alfredxing/brick/issues/new) for this!
+- Give feedback on issues. Look for the [feedback label](https://github.com/alfredxing/brick/issues?labels=feedback&page=1&state=open).
 
 ### Adding fonts via pull request
 Our quality standards are very high, and thus, please follow the instructions carefully.
