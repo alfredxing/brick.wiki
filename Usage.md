@@ -55,3 +55,6 @@ For example, if you wanted to force from server for TeX Gyre Heros while loading
 ```html
 <link rel="stylesheet" href="//brick.a.ssl.fastly.net/TeX+Gyre+Heros:400,700:f/Libre+Baskerville:400">
 ```
+
+### Browser compatibility
+For browser compatibility, see http://caniuse.com/woff
