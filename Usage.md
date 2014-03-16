@@ -57,4 +57,9 @@ For example, if you wanted to force from server for TeX Gyre Heros while loading
 ```
 
 ### Browser compatibility
-For browser compatibility, see http://caniuse.com/woff
+
+Chrome | Firefox (Gecko) | Internet Explorer | Opera | Safari
+--- | --- | --- | --- | ---
+6.0 |3.5 (1.9.1) | 9.0 | 11.10 | 5.1
+
+For full browser compatibility (including mobile), see http://caniuse.com/woff
