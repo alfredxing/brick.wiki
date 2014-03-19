@@ -14,7 +14,7 @@ These steps are difficult and take time; be prepared!
 4. Using the `master.ai` file provided in `[gh-pages]/specimen`, create a specimen image. Don't change the preview text. Showcase the different styles and weights of the font. Use the other images as guidelines.
     1. Export as a PNG with transparency enabled, and with a height of 150px.
     2. Optimize the PNG losslessly.
-5. Add the font to the catalogue file (`cat.json`).  
+5. Add the font to the catalogue (the JSON string in the beginning of `index.html`).  
 This is a standard JSON object. Under each font we find key-value paris. The key is the font weight and style (`700i` for bold italic, etc.), and the value is the local name of the font (find this in FontForge, under `Element > Font Info > Name For Humans`).
 6. Add the font to the website's font catalogue (`[gh-pages]/fonts/index.html`).  
 Use the other fonts as examples; this should be pretty straightforward.
