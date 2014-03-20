@@ -8,7 +8,7 @@ Our quality standards are very high, and thus, please follow the instructions ca
 These steps are difficult and take time; be prepared!
 
 1. Make sure the font is open source and its license is eligible for Brick (the SIL license and Apache license are okay, for others, read the license carefully).
-2. Make sure you have the original version of the font. These are usually downloaded from the author's website, GitHub, or the foundry's website. Don't download from Google Fonts or FontSquirrel unless you're sure they're the only places the font is hosted.
+2. Make sure you have the original version of the font. These are usually downloaded from the author's website, GitHub, or the foundry's website. If the font exists only in Google Fonts, download the font sources from the [Google Code project](https://code.google.com/p/googlefontdirectory/). Don't download from Google Fonts frontend or FontSquirrel unless you're sure they're the only places the font is hosted.
 3. **Using FontForge**, open the font and go to `File > Generate Fonts...` and save as "Web Open Font". **Do not alter the font in any way!**
     1. _Note_: Make sure you convert and upload all font styles and weights available in the family.
 4. Using the `specimen.ai` file provided in `fonts/`, create a specimen image. Don't change the preview text. Showcase the different styles and weights of the font. Use the other images as guidelines.
