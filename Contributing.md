@@ -1,6 +1,7 @@
 ### Simple & easy ways to contribute
 - Suggest a font. [Open up an issue](https://github.com/alfredxing/brick/issues/new) for this!
 - Give feedback on issues. Look for the [feedback label](https://github.com/alfredxing/brick/issues?labels=feedback&page=1&state=open).
+- [Support this project](https://www.gittip.com/Alfred%20Xing/) by helping to cover the costs associated with it.
 
 ### More advanced ways to contribute
 #### Adding fonts via pull request
