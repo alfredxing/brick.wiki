@@ -16,26 +16,26 @@ This will generate the following response (formatted):
     font-family: 'EB Garamond';
     font-style: normal;
     font-weight: 400;
-    src: local('EB Garamond 12'),url(//brick.a.ssl.fastly.net/ebgaramond/400.woff) format('woff');
+    src: local('EB Garamond 12'),url(//brick.a.ssl.fastly.net/fonts/ebgaramond/400.woff) format('woff');
 }
 @font-face {
     font-family: 'EB Garamond';
     font-style: italic;
     font-weight: 400;
-    src: local('EB Garamond 12 Italic'),url(//brick.a.ssl.fastly.net/ebgaramond/400i.woff) format('woff');
+    src: local('EB Garamond 12 Italic'),url(//brick.a.ssl.fastly.net/fonts/ebgaramond/400i.woff) format('woff');
 }
 
 @font-face {
     font-family: 'Open Sans';
     font-style: normal;
     font-weight: 400;
-    src: local('Open Sans'),url(//brick.a.ssl.fastly.net/opensans/400.woff) format('woff');
+    src: local('Open Sans'),url(//brick.a.ssl.fastly.net/fonts/opensans/400.woff) format('woff');
 }
 @font-face {
     font-family: 'Open Sans';
     font-style: normal;
     font-weight: 700;
-    src: local('Open Sans Bold'),url(//brick.a.ssl.fastly.net/opensans/700.woff) format('woff');
+    src: local('Open Sans Bold'),url(//brick.a.ssl.fastly.net/fonts/opensans/700.woff) format('woff');
 }
 ```
 
