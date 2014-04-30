@@ -1,7 +1,7 @@
 Feel free to add your site and the fonts used here!
 
 - [Brick](http://brick.im)
-  - Open Sans (400, 700)
+  - Linux Libertine (400), Open Sans (400)
 - [The Free & Open Science Class](http://scienceclass.github.io)
   - Crimson (400, 400i, 600, 600i, 700, 700i)
 - [Omphalosskeptic’s Userpage](http://omphalosskeptic.github.io)
