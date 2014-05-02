@@ -1,1 +1,2 @@
-[Usage](../Usage)
+[**Usage**](../Usage)  
+[**Contributing**](../Contributing)  
