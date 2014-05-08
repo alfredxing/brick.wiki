@@ -6,3 +6,5 @@ Feel free to add your site and the fonts used here!
   - Crimson (400, 400i, 600, 600i, 700, 700i)
 - [Omphalosskeptic’s Userpage](http://omphalosskeptic.github.io)
   - Alegreya (400, 400i, 700, 700i, 900, 900i)
+- [Mammoth](https://mammothhq.com)
+  - Noto Serif (400, 400i, 700, 700i), Roboto (300, 400, 900)
