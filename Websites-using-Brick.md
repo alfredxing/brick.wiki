@@ -8,3 +8,5 @@ Feel free to add your site and the fonts used here!
   - Alegreya (400, 400i, 700, 700i, 900, 900i)
 - [Mammoth](https://mammothhq.com)
   - Noto Serif (400, 400i, 700, 700i), Roboto (300, 400, 900)
+- [Markdown, Humanized](https://markdowner.github.io)
+  - Alegreya (400, 400i, 700, 700i), Comic Neue (300, 300i, 400, 400i, 700, 700i), Linux Libertine (400, 400i, 700, 700i), Roboto (300, 300i, 700, 700i, 900, 900i), Latin Modern Roman (400, 400i, 700, 700i)
