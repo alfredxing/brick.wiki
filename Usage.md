@@ -53,7 +53,7 @@ We have a set of flags that you can add after the weights for each font to custo
 
 For example, if you wanted to force from server for TeX Gyre Heros while loading Libre Baskerville normally, you would use
 ```html
-<link rel="stylesheet" href="//brick.a.ssl.fastly.net/TeX+Gyre+Heros:400,700:f/Libre+Baskerville:400">
+<link rel="stylesheet" href="http://brick.a.ssl.fastly.net/TeX+Gyre+Heros:400,700:f/Libre+Baskerville:400">
 ```
 
 ### Browser compatibility
