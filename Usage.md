@@ -3,12 +3,12 @@ Brick was built to be easy-to-use. For uniformity, our URL formatting rules are 
 
 To get started, simply add a stylesheet on your site with the following format:
 ```html
-<link rel="stylesheet" href="//brick.a.ssl.fastly.net/Font+name:weights:[flags]/Font+name...">
+<link rel="stylesheet" href="http://brick.a.ssl.fastly.net/Font+name:weights:[flags]/Font+name...">
 ```
 
 For example, to use EB Garamond (regular and italic) and Open Sans (regular and bold), simply use
 ```html
-<link rel="stylesheet" href="//brick.a.ssl.fastly.net/EB+Garamond:400,400i/Open+Sans:400,700">
+<link rel="stylesheet" href="http://brick.a.ssl.fastly.net/EB+Garamond:400,400i/Open+Sans:400,700">
 ```
 This will generate the following response (formatted):
 ```css
@@ -16,26 +16,26 @@ This will generate the following response (formatted):
     font-family: 'EB Garamond';
     font-style: normal;
     font-weight: 400;
-    src: local('EB Garamond 12'),url(//brick.a.ssl.fastly.net/fonts/ebgaramond/400.woff) format('woff');
+    src: local('EB Garamond 12'),url(http://brick.a.ssl.fastly.net/fonts/ebgaramond/400.woff) format('woff');
 }
 @font-face {
     font-family: 'EB Garamond';
     font-style: italic;
     font-weight: 400;
-    src: local('EB Garamond 12 Italic'),url(//brick.a.ssl.fastly.net/fonts/ebgaramond/400i.woff) format('woff');
+    src: local('EB Garamond 12 Italic'),url(http://brick.a.ssl.fastly.net/fonts/ebgaramond/400i.woff) format('woff');
 }
 
 @font-face {
     font-family: 'Open Sans';
     font-style: normal;
     font-weight: 400;
-    src: local('Open Sans'),url(//brick.a.ssl.fastly.net/fonts/opensans/400.woff) format('woff');
+    src: local('Open Sans'),url(http://brick.a.ssl.fastly.net/fonts/opensans/400.woff) format('woff');
 }
 @font-face {
     font-family: 'Open Sans';
     font-style: normal;
     font-weight: 700;
-    src: local('Open Sans Bold'),url(//brick.a.ssl.fastly.net/fonts/opensans/700.woff) format('woff');
+    src: local('Open Sans Bold'),url(http://brick.a.ssl.fastly.net/fonts/opensans/700.woff) format('woff');
 }
 ```
 
