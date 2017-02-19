@@ -3,7 +3,7 @@ Brick was built to be easy-to-use. For uniformity, our URL formatting rules are 
 
 To get started, simply add a stylesheet on your site with the following format:
 ```html
-<link rel="stylesheet" href="//brick.a.ssl.fastly.net/Font+name:weights:[flags]/Font+name...">
+<link rel="stylesheet" href="//brick.a.ssl.fastly.net/Font+Name:weights[:flags]/Font+Name...">
 ```
 
 For example, to use EB Garamond (regular and italic) and Open Sans (regular and bold), simply use
