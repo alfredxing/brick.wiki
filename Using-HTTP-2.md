@@ -1,0 +1,1 @@
+Use `//brick.freetls.fastly.net` instead of `//brick.a.ssl.fastly.net`
