@@ -3,12 +3,12 @@ Brick was built to be easy-to-use. For uniformity, our URL formatting rules are 
 
 To get started, simply add a stylesheet on your site with the following format:
 ```html
-<link rel="stylesheet" href="//brick.a.ssl.fastly.net/Font+Name:weights[:flags]/Font+Name...">
+<link rel="stylesheet" href="//brick.freetls.fastly.net/Font+Name:weights[:flags]/Font+Name...">
 ```
 
 For example, to use EB Garamond (regular and italic) and Open Sans (regular and bold), simply use
 ```html
-<link rel="stylesheet" href="//brick.a.ssl.fastly.net/EB+Garamond:400,400i/Open+Sans:400,700">
+<link rel="stylesheet" href="//brick.freetls.fastly.net/EB+Garamond:400,400i/Open+Sans:400,700">
 ```
 This will generate the following response (formatted):
 ```css
@@ -16,26 +16,26 @@ This will generate the following response (formatted):
     font-family: 'EB Garamond';
     font-style: normal;
     font-weight: 400;
-    src: local('EB Garamond 12'),url(//brick.a.ssl.fastly.net/fonts/ebgaramond/400.woff) format('woff');
+    src: local('EB Garamond 12'),url(//brick.freetls.fastly.net/fonts/ebgaramond/400.woff) format('woff');
 }
 @font-face {
     font-family: 'EB Garamond';
     font-style: italic;
     font-weight: 400;
-    src: local('EB Garamond 12 Italic'),url(//brick.a.ssl.fastly.net/fonts/ebgaramond/400i.woff) format('woff');
+    src: local('EB Garamond 12 Italic'),url(//brick.freetls.fastly.net/fonts/ebgaramond/400i.woff) format('woff');
 }
 
 @font-face {
     font-family: 'Open Sans';
     font-style: normal;
     font-weight: 400;
-    src: local('Open Sans'),url(//brick.a.ssl.fastly.net/fonts/opensans/400.woff) format('woff');
+    src: local('Open Sans'),url(//brick.freetls.fastly.net/fonts/opensans/400.woff) format('woff');
 }
 @font-face {
     font-family: 'Open Sans';
     font-style: normal;
     font-weight: 700;
-    src: local('Open Sans Bold'),url(http://brick.a.ssl.fastly.net/fonts/opensans/700.woff) format('woff');
+    src: local('Open Sans Bold'),url(http://brick.freetls.fastly.net/fonts/opensans/700.woff) format('woff');
 }
 ```
 
@@ -53,7 +53,7 @@ We have a set of flags that you can add after the weights for each font to custo
 
 For example, if you wanted to force from server for TeX Gyre Heros while loading Libre Baskerville normally, you would use
 ```html
-<link rel="stylesheet" href="//brick.a.ssl.fastly.net/TeX+Gyre+Heros:400,700:f/Libre+Baskerville:400">
+<link rel="stylesheet" href="//brick.freetls.fastly.net/TeX+Gyre+Heros:400,700:f/Libre+Baskerville:400">
 ```
 
 ### Browser compatibility
